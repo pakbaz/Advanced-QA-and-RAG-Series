@@ -24,7 +24,7 @@ filelock==3.13.4
 fonttools==4.51.0
 frozenlist==1.4.1
 fsspec==2024.3.1
-gradio==4.28.3
+gradio==6.15.0
 gradio_client==0.16.0
 greenlet==3.0.3
 h11==0.14.0
